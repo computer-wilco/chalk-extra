@@ -1,8 +1,8 @@
 {
   "name": "chalk-extra",
-  "version": "0.1.4",
-  "description": "A collection of extra chalk features, such as figlet and gradient string support.",
-  "main": "dist/chalk-extra.min.js",
+  "version": "0.2.0",
+  "description": "A collection of extra chalk features.",
+  "main": "chalk-extra.js",
   "homepage": "https://github.com/computer-wilco/chalk-extra#readme",
   "bugs": {
     "url": "https://github.com/computer-wilco/chalk-extra/issues"
@@ -12,8 +12,6 @@
     "url": "git+https://github.com/computer-wilco/chalk-extra.git"
   },
   "scripts": {
-    "test": "node dist/test.js",
-    "build": "rollup -c",
     "update": "npx -y Jelmerro/nus"
   },
   "type": "module",
@@ -23,22 +21,8 @@
   ],
   "author": "Wilco Joosen",
   "license": "MIT",
-  "types": "./types/chalk-extra.d.ts",
-  "devDependencies": {
-    "@rollup/plugin-commonjs": "29.0.3",
-    "@rollup/plugin-json": "6.1.0",
-    "@rollup/plugin-node-resolve": "16.0.3",
-    "@rollup/plugin-replace": "6.0.3",
-    "@rollup/plugin-terser": "1.0.0",
-    "chalk-animation": "2.0.3",
-    "figlet": "1.11.0",
-    "gradient-string": "3.0.0",
-    "magic-string": "0.30.21",
-    "ora": "9.4.0",
-    "rollup": "4.61.1",
-    "strip-comments": "2.0.1"
-  },
+  "types": "./chalk-extra.d.ts",
   "dependencies": {
-    "chalk": "5.6.2"
+    "chalk": "6.0.0"
   }
 }
